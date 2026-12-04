@@ -9,10 +9,10 @@
 
 A few things about me:
 
-Current: @CharacterQuilt
+Current: Mercator Intelligence
 
 * University of Waterloo, Engineering Graduate
-* ~3 years of full time experience as a Software Engineer
+* ~4 years of full time experience as a Software Engineer
 
 <h3 align="left">Connect with me::</h3>
 <div align="left"> 
